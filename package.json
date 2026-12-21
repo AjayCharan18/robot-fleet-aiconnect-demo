@@ -1,0 +1,16 @@
+{
+  "name": "robot-fleet-aiconnect-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Robot Fleet Ops Console: a static demo of TensorPass AI Connect Web Components with in-page tools, approval-gated dispatch and prompt-injection hardening.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs dist",
+    "test": "node --test tests/",
+    "pentest": "node /workspace/tensorpass-ai-connect/integrations/claude-code/skills/aiconnect-hardening/scripts/pentest.mjs --unit --policy js/policy.js"
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}
